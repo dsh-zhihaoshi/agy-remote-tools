@@ -174,7 +174,7 @@ gh issue list -R <REPO> --state open --label todo --limit 30 \
 
 ## 6. Automations 定时任务调用模板
 
-在 Antigravity Web（`antigravity.google.com`）或 Antigravity App 的 **Automations** 中新建云端定时任务（如每 4 小时 `0 */4 * * *`，模型可选 `hydragonlow`），Prompt 只需填写以下精简模板并替换 `<AGENT_ID>`：
+在 Antigravity Web（`antigravity.google.com`）或 Antigravity App 的 **Automations** 中新建云端定时任务（如每 4 小时 `0 */4 * * *`，模型选择 `flashlite`），Prompt 只需填写以下精简模板并替换 `<AGENT_ID>`：
 
 ```text
 请先加载仓库内技能 `agy-patrol`（`.agents/skills/agy-patrol/SKILL.md`）并阅读根目录 `AGENTS.md`，以身份标识 `[your-account@gmail.com]` 对仓库 `dsh-zhihaoshi/agy-remote-tools` 执行一轮完整定时巡检：严格遵守并发检查、优先互审（严禁自审自合）、认领最早 todo、Kaggle GPU 共享安全锁（禁止盲目 `kgsh down -s all`、日志必带 `--tail 80`）以及密钥安全与交接汇报规则。
