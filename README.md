@@ -6,6 +6,7 @@ Antigravity Remote Agents 云端工具箱，当前内置 **`kaggle-shell-mcp` (`
 
 - `.agents/environment.json`：每次新建 Remote Agents 会话时自动执行 `python3 -m pip install -U kaggle-shell-mcp`。
 - `.agents/skills/kgsh-remote/SKILL.md`：云端 Agent 使用 `kgsh` 启停 GPU、同步代码、查看日志与强制关机省额度的规范。
+- `.agents/skills/agy-patrol/SKILL.md`：多 AGY 账号定时巡检协作 SOP（并发检查、优先互审、认领 `todo`、Kaggle GPU 共享安全锁与交接规范）。
 
 ## 启用步骤（`antigravity.google.com` 或 Antigravity App）
 
